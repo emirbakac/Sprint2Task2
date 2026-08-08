@@ -1,0 +1,6 @@
+.DS_Store
+*.swp
+*.tmp
+
+# Large local SCD2 test dataset
+test_data/*.csv
